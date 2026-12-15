@@ -1,0 +1,21 @@
+name: dulce_app
+description: Catálogo y pedidos de DULCÉ Pastelería.
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  http: ^1.2.2
+  url_launcher: ^6.3.0
+  sqflite_common_ffi_web: ^1.3.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
